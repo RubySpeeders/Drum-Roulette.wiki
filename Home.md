@@ -1,12 +1,13 @@
 Welcome to the US-Navy-Project wiki!
 
 # About the Project
+This project was built to enable percussionists in the US Navy Band to assign themselves instruments for ceremonies, and alleviate the tedious daily task of manually assigning parts. 
 
 # About the Team
 
 Sarah Peters: Project Manager and Frontend Architect
 
-Chihiro Snider: Frontend Architect
+Chihiro Snider: Frontend Architect and UX Designer
 
 Charlotte Kies: Backend Architect
 
