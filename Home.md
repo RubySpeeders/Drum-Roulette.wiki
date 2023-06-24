@@ -1,12 +1,14 @@
 Welcome to the US-Navy-Project wiki!
 
-# About the Project
+### About the Project
 
-# About the Team
+### About the Team
 
-## Sarah Peters: Team Lead 
-## Charlotte Kies: Backend Architect
-## Chihiro Snider: Frontend Architect
+Sarah Peters: Frontend Lead Architect and Project Lead
 
-# Screenshots
+Chihiro Snider: Frontend Architect
+
+Charlotte Kies: Backend Architect
+
+### Screenshots
 
