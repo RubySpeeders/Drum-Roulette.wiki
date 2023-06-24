@@ -4,7 +4,7 @@ Welcome to the US-Navy-Project wiki!
 
 ### About the Team
 
-Sarah Peters: Frontend Lead Architect and Project Lead
+Sarah Peters: Project Manager and Frontend Lead Architect
 
 Chihiro Snider: Frontend Architect
 
