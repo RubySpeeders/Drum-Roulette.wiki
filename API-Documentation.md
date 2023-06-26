@@ -4,6 +4,7 @@ There are two endpoints, that return:
 2. Band Data (all bands)
 
 The endpoint that returns users data:
+{baseURL}/users
 ```
 [
    {
@@ -30,6 +31,7 @@ The endpoint that returns users data:
 ```
 
 The endpoint that returns ensembles (bands) data:
+{baseURL}/bands
 ```
 [
    {
