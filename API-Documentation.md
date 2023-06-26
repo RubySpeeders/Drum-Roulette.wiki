@@ -11,7 +11,7 @@ The endpoint that returns user data:
      "first_name": String,
      "last_name": String,
      "branch": {
-          "branch_id": Integer,
+          "branch_id": Integer, // unique identifier
           "branch_name": String,
           "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
           },
@@ -36,7 +36,7 @@ The endpoint that returns ensemble (band) data:
      "band_id": Integer, // unique identifier
      "band_name": String,
      "branch": {
-          "branch_id": Integer,
+          "branch_id": Integer, // unique identifier
           "branch_name": String,
           "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
      }
