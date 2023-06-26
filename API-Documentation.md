@@ -4,7 +4,7 @@ There are two endpoints, that return
 2. Band Data
 
 The endpoint that returns user data:
-
+```
 {
      "user_id": Integer,
      "first_name": String,
@@ -23,5 +23,6 @@ The endpoint that returns user data:
                "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
           }
       },
-     "image": "https://server.pickyourdrum.link/files/musicians/crummel-chad.jpg"
+     "image": String
 }
+```
