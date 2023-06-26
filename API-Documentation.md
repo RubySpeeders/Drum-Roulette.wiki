@@ -1,7 +1,7 @@
 # Version 1.0
 There are two endpoints, that return: 
-1. User Data
-2. Band Data
+1. User Data (all users)
+2. Band Data (all bands)
 
 The endpoint that returns users data:
 ```
