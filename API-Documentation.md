@@ -3,7 +3,7 @@ There are two endpoints, that return:
 1. User Data
 2. Band Data
 
-The endpoint that returns user data:
+The endpoint that returns users data:
 ```
 [
    {
@@ -29,7 +29,7 @@ The endpoint that returns user data:
 ]
 ```
 
-The endpoint that returns ensemble (band) data:
+The endpoint that returns ensembles (bands) data:
 ```
 [
    {
