@@ -7,7 +7,7 @@ The endpoint that returns user data:
 ```
 [
    {
-     "user_id": Integer,
+     "user_id": Integer, // unique identifier
      "first_name": String,
      "last_name": String,
      "branch": {
