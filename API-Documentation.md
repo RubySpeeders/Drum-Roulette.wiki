@@ -1,9 +1,30 @@
+# Version 2.0
+There is currently one endpoint that returns Navy Musician data 
+
+### {baseURL/navy/musicians}
+```
+{
+"message": "Query executed successfully",
+"data": [
+          {
+            "user_id": INT // unique ID
+            "first_name": STRING
+            "last_name": STRING
+            "ensemble_id": INT // unique ID
+            "ensemble_name": STRING
+            "branch_id": INT // unique ID
+            "branch_name": STRING
+            "image": STRING
+          }
+        ]
+```
+
 # Version 1.0
 There are two endpoints, that return: 
 1. User Data (all users)
 2. Band Data (all bands)
 
-The endpoint that returns users data:
+### The endpoint that returns users data:
 {baseURL}/users
 ```
 [
