@@ -1,7 +1,7 @@
 # Version 2.0
-There is currently one endpoint that returns Navy Musician data 
+There is currently one endpoint that returns all musicians
 
-### {baseURL/navy/musicians}
+### {baseURL/musicians}
 ```
 {
 "message": "Query executed successfully",
