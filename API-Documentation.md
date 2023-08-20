@@ -7,14 +7,23 @@ There is currently one endpoint that returns all musicians
 "message": "Query executed successfully",
 "data": [
           {
-            "user_id": INT // unique ID
-            "first_name": STRING
-            "last_name": STRING
-            "ensemble_id": INT // unique ID
-            "ensemble_name": STRING
-            "branch_id": INT // unique ID
-            "branch_name": STRING
-            "image": STRING
+            "user_id": Integer, // unique identifier
+            "first_name": String,
+            "last_name": String,
+            "branch": {
+                 "branch_id": Integer, // unique identifier
+                 "branch_name": String,
+                 "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             },
+            "band": {
+                 "band_id": Integer, // unique identifier
+                 "band_name": String,
+            "branch": {
+                 "branch_id": // unique identifier
+                "branch_name": String,
+                "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             }
+            "image": String
           }
         ]
 ```
