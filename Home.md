@@ -11,5 +11,7 @@ Chihiro Snider: Frontend Architect and UX Designer
 
 Charlotte Kies: Backend Architect
 
+Angelo Quail: Backend and Frontend Engineer
+
 # Screenshots
 
