@@ -12,7 +12,7 @@
 
 ## How it Works
 - API Gateway defines endpoints and trigger AWS Lambda functions
-- AWS Lambda functions establish connections to database and handle CRUD operations, return response to the client
+- AWS Lambda functions establish connections to database running on Lightsail Instance and handle CRUD operations. Return response to the client
 
 ![Version 2.0 Architecture Diagram](https://github.com/RubySpeeders/Drum-Roulette/assets/85890565/3d112f6d-f6b2-4f2f-915a-bbcb50103fd9)
 
@@ -34,7 +34,7 @@
 ## How it Works
 - Resource Server defines endpoints
 - NGINX Webserver listens on open port. Directs HTTPS requests to different Spring Boot applications running on different ports, based on the domain in the endpoint
-- Resource server establishes connection to database and handles CRUD operations and returns response to the client
+- Resource server establishes connection to database running on same Lightsail Instance, handles CRUD operations and returns response to the client
 
 
 ![Version 1.0 architecture diagram](https://github.com/RubySpeeders/US-Navy-Project/assets/85890565/abc3ba29-fc51-45ab-b241-1835cb7244d7)
