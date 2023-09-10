@@ -1,7 +1,7 @@
 # Version 2.0
 Leverages API Gateway and AWS Lambda
 
-#### All musicians
+### All musicians
 - Request Type: GET
 - Endpoint: {baseURL}/musicians
 - JSON structure and datatypes:
