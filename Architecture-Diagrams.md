@@ -4,7 +4,7 @@
 - Removes Spring Boot Resource Server. Replaced by API Gateway
 - Removes need for proxy web server
 
-## Benefits: 
+## Benefits
 - Remove heavyweight spring boot server 
 - No need to pay for Lightsail or EC2 with memory sufficient to host Spring Boot resource server. 
 - Reduced cost
@@ -21,12 +21,12 @@
 ## Version High Level Description
 - Leverages AWS Lightsail, Java with Spring Boot, NGNIX as a proxy server, and PostgreSQL
 
-## Benefits: 
+## Benefits 
 - Can host multiple resource servers for multiple applications 
 - Can define and host multiple backend applications and services on the same instance
 - Serves as a great playground to learn about managing backend services with server-based/traditional architecture
 
-## Downsides:
+## Downsides
 - Need to pay for a Lightsail or EC2 instance large enough to host spring boot application
 - Need to manage servers. High maintenance. 
 - Manually managing security against potential attacks including DDoS 
