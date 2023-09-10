@@ -99,7 +99,7 @@ Leverages API Gateway and AWS Lambda
 
 ```
 
-### All musicians in the air-force
+### All musicians in the Air-Force
 - Request Type: GET
 - Endpoint: {baseURL}/musicians/air-force
 - JSON structure and datatypes:
@@ -133,7 +133,7 @@ Leverages API Gateway and AWS Lambda
 ```
 
 
-### All musicians in the marines
+### All musicians in the Marines
 - Request Type: GET
 - Endpoint: {baseURL}/musicians/marines
 - JSON structure and datatypes:
