@@ -10,7 +10,7 @@
 - Reduced cost
 - DDoS protection 
 
-## Summary
+## How it Works
 - API Gateway defines endpoints and trigger AWS Lambda functions
 - AWS Lambda functions establish connections to database and handle CRUD operations, return response to the client
 
@@ -31,7 +31,7 @@
 - Need to manage servers. High maintenance. 
 - Manually managing security against potential attacks including DDoS 
 
-## Summary
+## How it Works
 - Resource Server defines endpoints
 - NGINX Webserver listens on open port. Directs HTTPS requests to different Spring Boot applications running on different ports, based on the domain in the endpoint
 - Resource server establishes connection to database and handles CRUD operations and returns response to the client
