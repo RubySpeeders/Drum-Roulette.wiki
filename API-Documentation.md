@@ -58,6 +58,8 @@ Leverages API Gateway and AWS Lambda
  }
 
 ```
+# Version 1.0
+Leverages Java Spring Boot
 
 The endpoint that returns ensembles (bands) data:
 {baseURL}/bands
