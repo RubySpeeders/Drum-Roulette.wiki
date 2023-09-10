@@ -18,7 +18,7 @@
 
 
 # Version 1.0
-## Version High Level Description
+## Version Summary
 - Leverages AWS Lightsail, Java with Spring Boot, NGNIX as a proxy server, and PostgreSQL
 
 ## Benefits 
