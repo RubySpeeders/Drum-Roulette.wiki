@@ -1,11 +1,15 @@
 # Version 2.0
-There is currently one endpoint that returns all musicians
+Leverages API Gateway and AWS Lambda
 
-### {baseURL/musicians}
+#### All musicians
+#### Request Type: GET
+#### Endpoint: {baseURL}/musicians
+#### JSON structure and datatypes:
 ```
 {
-"message": "Query executed successfully",
-"data": [
+  "message": "Query executed successfully",
+  "musicians": 
+       [
           {
             "user_id": Integer, // unique identifier
             "first_name": String,
@@ -23,9 +27,143 @@ There is currently one endpoint that returns all musicians
                 "branch_name": String,
                 "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
              }
-            "image": String
+            "image": String  // Important! This can be null. 
           }
-        ]
+       ]
+ }
+
+```
+### All musicians in the Navy
+#### Request Type: GET
+#### Endpoint: {baseURL}/musicians/navy
+#### JSON structure and datatypes:
+
+```
+{
+  "message": "Query executed successfully",
+  "musicians": 
+       [
+          {
+            "user_id": Integer, // unique identifier
+            "first_name": String,
+            "last_name": String,
+            "branch": {
+                 "branch_id": Integer, // unique identifier
+                 "branch_name": String,
+                 "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             },
+            "band": {
+                 "band_id": Integer, // unique identifier
+                 "band_name": String,
+            "branch": {
+                 "branch_id": // unique identifier
+                "branch_name": String,
+                "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             }
+            "image": String // Important! This can be null.  
+          }
+       ]
+ }
+
+```
+### All musicians in the Army
+#### Request Type: GET
+#### Endpoint: {baseURL}/musicians/army
+#### JSON structure and datatypes:
+```
+{
+  "message": "Query executed successfully",
+  "musicians": 
+       [
+          {
+            "user_id": Integer, // unique identifier
+            "first_name": String,
+            "last_name": String,
+            "branch": {
+                 "branch_id": Integer, // unique identifier
+                 "branch_name": String,
+                 "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             },
+            "band": {
+                 "band_id": Integer, // unique identifier
+                 "band_name": String,
+            "branch": {
+                 "branch_id": // unique identifier
+                "branch_name": String,
+                "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             }
+            "image": String // Important! This can be null.  
+          }
+       ]
+ }
+
+```
+
+### All musicians in the air-force
+#### Request Type: GET
+#### Endpoint: {baseURL}/musicians/air-force
+#### JSON structure and datatypes:
+```
+{
+  "message": "Query executed successfully",
+  "musicians": 
+       [
+          {
+            "user_id": Integer, // unique identifier
+            "first_name": String,
+            "last_name": String,
+            "branch": {
+                 "branch_id": Integer, // unique identifier
+                 "branch_name": String,
+                 "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             },
+            "band": {
+                 "band_id": Integer, // unique identifier
+                 "band_name": String,
+            "branch": {
+                 "branch_id": // unique identifier
+                "branch_name": String,
+                "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             }
+            "image": String // Important! This can be null.  
+          }
+       ]
+ }
+
+```
+
+
+### All musicians in the marines
+#### Request Type: GET
+#### Endpoint: {baseURL}/musicians/marines
+#### JSON structure and datatypes:
+```
+{
+  "message": "Query executed successfully",
+  "musicians": 
+       [
+          {
+            "user_id": Integer, // unique identifier
+            "first_name": String,
+            "last_name": String,
+            "branch": {
+                 "branch_id": Integer, // unique identifier
+                 "branch_name": String,
+                 "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             },
+            "band": {
+                 "band_id": Integer, // unique identifier
+                 "band_name": String,
+            "branch": {
+                 "branch_id": // unique identifier
+                "branch_name": String,
+                "nickname_id": Integer // unique identifier, foreign key relationship to the Nickname table
+             }
+            "image": String // Important! This can be null.  
+          }
+       ]
+ }
+
 ```
 
 # Version 1.0
