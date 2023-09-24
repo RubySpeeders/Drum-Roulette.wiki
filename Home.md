@@ -13,5 +13,7 @@ Charlotte Kies: Backend Architect
 
 Angelo Quail: Backend and Frontend Engineer
 
+Meaghan Kawaller: UX/UI Designer
+
 # Screenshots
 
