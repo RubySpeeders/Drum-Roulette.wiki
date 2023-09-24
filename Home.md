@@ -5,7 +5,7 @@ This project was built to enable percussionists in the US Navy Band to assign th
 
 # About the Team
 
-Sarah Peters: Project Manager and Frontend Architect
+Sarah Peters: Product Manager and Frontend Architect
 
 Chihiro Snider: Frontend Architect and UX Designer
 
