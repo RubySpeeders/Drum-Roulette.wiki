@@ -13,7 +13,7 @@ Leverages API Gateway and AWS Lambda
           {
             "branch_id": Integer, // unique identifier
             "branch_name": String,
-            "image": String  // Important!
+            "image": String  //
           }
        ]
  }
